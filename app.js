@@ -22,7 +22,8 @@
     { key: 'Godrej',       label: 'Godrej Properties',   logo: L + 'godrej-logo.svg' },
     { key: 'DLF',          label: 'DLF',                 logo: L + 'dlf-logo-dark.webp' },
     { key: 'Puraniks',     label: 'Puraniks',            logo: L + 'puraniks-logo.svg' },
-    { key: 'Rudram',       label: 'Rudram Realty',       logo: L + 'rudram-realty-logo.png' }
+    { key: 'Rudram',       label: 'Rudram Realty',       logo: L + 'rudram-realty-logo.png' },
+    { key: 'Sugee',        label: 'Sugee Group',         logo: L + 'sugee-group-logo.png' }
   ];
 
   const PROJECTS = [
@@ -391,6 +392,27 @@
       rera: RERA_PENDING,
       towers: ['Grand Entrance Gate', 'Paved Internal Roads', '24/7 Manned Security', 'Landscaped Gardens'],
       images: [P + 'rudram-karjat-blooms.jpg']
+    },
+    {
+      id: 'sugee-verandas-karjat',
+      category: 'Land Plots',
+      dev: 'Sugee',
+      name: 'Sugee Verandas',
+      area: 'Karjat (Karjat–Khopoli Marg)',
+      region: 'Thane Luxury Corridor',
+      bhk: [],
+      typology: 'NA Villa Plots (51 Exclusive Plots)',
+      size: '2,000 – 5,400 sq.ft.',
+      price: 'Price on Request*',
+      possession: 'Dec 2028',
+      about: 'A boutique 6-acre low-density gated plotted community by Sugee Group at Village Varne, off Karjat–Khopoli Marg. Offers 51 exclusive clear-title NA villa plots with individual 7/12 extracts, Zen Garden, Butterfly Garden, Colour Garden, and 24/7 CCTV-secured compound.',
+      config: [
+        ['Standard Villa Plot', '2,000 – 3,000 sq.ft.'],
+        ['Grand Estate Plot', '3,500 – 5,400 sq.ft.']
+      ],
+      rera: 'PP1270002600654',
+      towers: ['51 Exclusive NA Plots', 'Individual 7/12 Extract', 'Zen & Butterfly Gardens', '24/7 Gated Security'],
+      images: [P + 'sugee-verandas-karjat.jpg']
     },
     {
       id: 'godrej-hillview-plots',

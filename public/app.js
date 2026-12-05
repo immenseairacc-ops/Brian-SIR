@@ -345,6 +345,263 @@
       rera: RERA_PENDING,
       towers: ['Ascend Tower 1', 'Tower 2'],
       images: [P + 'godrej-ascend-thane.webp']
+    },
+
+    /* ---------- LAND PLOTS MANDATES ---------- */
+    {
+      id: 'godrej-hillview-plots',
+      category: 'Land Plots',
+      dev: 'Godrej',
+      name: 'Godrej Hillview Estate',
+      area: 'Khopoli – Khalapur, MMR',
+      region: 'Thane Luxury Corridor',
+      bhk: [],
+      typology: 'NA Villa Plots',
+      size: '1,200 – 2,400 sq.ft.',
+      price: '₹ 68 Lakhs*',
+      possession: 'Phased Handover',
+      about: 'A master-planned plotted development surrounded by Sahyadri hillscapes along the Mumbai–Pune Expressway corridor. Features clear-title NA villa plots, internal concrete roads, landscaped botanical parks, and a resort clubhouse.',
+      config: [
+        ['Standard Villa Plot', '1,200 – 1,500 sq.ft.'],
+        ['Corner Estate Plot', '1,800 – 2,000 sq.ft.'],
+        ['Signature Hill Plot', '2,200 – 2,400 sq.ft.']
+      ],
+      rera: 'P52000055348',
+      towers: ['Phase 1 Hillview', 'Phase 2 Orchard Plots', 'Clubhouse Reserve'],
+      images: [P + 'godrej-reserve-kandivali.webp']
+    },
+    {
+      id: 'lodha-villa-plots',
+      category: 'Land Plots',
+      dev: 'Lodha',
+      name: 'Lodha Gated Villa Plots',
+      area: 'Panvel – Dombivli Corridor, MMR',
+      region: 'Thane Luxury Corridor',
+      bhk: [],
+      typology: 'Gated NA Villa Plots',
+      size: '1,500 – 3,000 sq.ft.',
+      price: '₹ 1.15 Cr*',
+      possession: 'Ready for Construction',
+      about: 'Exclusive clear-title residential land parcels within a secure gated estate with underground utilities, tree-lined avenues, lakefront promenade, and rapid connectivity to Navi Mumbai International Airport and Atal Setu.',
+      config: [
+        ['Classic Villa Plot', '1,500 – 1,800 sq.ft.'],
+        ['Grand Estate Plot', '2,200 – 3,000 sq.ft.']
+      ],
+      rera: RERA_PENDING,
+      towers: ['Avenue Enclave', 'Lakefront Villa Zone'],
+      images: [P + 'lodha-bellevue-landscape.jpg']
+    },
+    {
+      id: 'kalpataru-aria-plots',
+      category: 'Land Plots',
+      dev: 'Kalpataru',
+      name: 'Kalpataru Aria Plots',
+      area: 'Karjat – Khopoli Belt, MMR',
+      region: 'Thane Luxury Corridor',
+      bhk: [],
+      typology: 'Master-Planned NA Plots',
+      size: '1,600 – 3,500 sq.ft.',
+      price: '₹ 85 Lakhs*',
+      possession: 'Ready & Phased',
+      about: 'Low-density weekend and primary villa land plots curated by Kalpataru amidst serene riverfront greens. Complete with 24/7 security, paved boulevards, wellness pavilion, and ready infrastructure.',
+      config: [
+        ['Garden Plot', '1,600 – 2,000 sq.ft.'],
+        ['Estate Villa Plot', '2,500 – 3,500 sq.ft.']
+      ],
+      rera: RERA_PENDING,
+      towers: ['Riverside Precinct', 'Meadow Plots'],
+      images: [P + 'kalpataru-parkcity.jpg']
+    },
+    {
+      id: 'rustomjee-belle-vie-plots',
+      category: 'Land Plots',
+      dev: 'Rustomjee',
+      name: 'Rustomjee Belle Vie Plots',
+      area: 'Kasara Hills, Thane–MMR',
+      region: 'Thane Luxury Corridor',
+      bhk: [],
+      typology: 'Hilltop Gated Estate Plots',
+      size: '2,000 – 7,000 sq.ft.',
+      price: '₹ 1.25 Cr*',
+      possession: 'Phased Handover',
+      about: 'An 88-acre gated hilltop plotted sanctuary off the Samruddhi Mahamarg & Mumbai–Nashik corridor. Designed for custom luxury villas with panoramic valley decks, nature trails, and a private lifestyle club.',
+      config: [
+        ['Valley View Plot', '2,000 – 3,000 sq.ft.'],
+        ['Bespoke Manor Plot', '4,500 – 7,000 sq.ft.']
+      ],
+      rera: RERA_PENDING,
+      towers: ['Ridge Precinct', 'Valley Crest Plots'],
+      images: [P + 'rustomjee-seasons-courtyard.webp']
+    },
+    {
+      id: 'dosti-greater-thane-plots',
+      category: 'Land Plots',
+      dev: 'Dosti',
+      name: 'Dosti Clear-Title NA Plots',
+      area: 'Kalher – Bhiwandi Corridor, Thane',
+      region: 'Thane Luxury Corridor',
+      bhk: [],
+      typology: 'Clear-Title NA Land Plots',
+      size: '1,100 – 2,200 sq.ft.',
+      price: '₹ 62 Lakhs*',
+      possession: 'Under development',
+      about: 'Well-connected residential land parcels positioned along the fast-growing Thane–Bhiwandi–Kalyan growth corridor with planned Metro connectivity, gated compound security, and ready water & power lines.',
+      config: [
+        ['Compact Villa Plot', '1,100 – 1,400 sq.ft.'],
+        ['Prime Corner Plot', '1,800 – 2,200 sq.ft.']
+      ],
+      rera: RERA_PENDING,
+      towers: ['Sector A Enclave', 'Sector B Plots'],
+      images: [P + 'dosti-west-county.jpg']
+    },
+    {
+      id: 'runwal-hillside-plots',
+      category: 'Land Plots',
+      dev: 'Runwal',
+      name: 'Runwal Hillside Plots',
+      area: 'Panvel – Karjat Corridor, MMR',
+      region: 'Thane Luxury Corridor',
+      bhk: [],
+      typology: 'Resort-Style Gated Plots',
+      size: '1,400 – 2,800 sq.ft.',
+      price: '₹ 78 Lakhs*',
+      possession: 'Phased Handover',
+      about: 'Scenic gated land plots set in a tranquil green valley with landscaped amphitheatre, cycling tracks, and dedicated clubhouse facilities—ideal for second homes and long-term land appreciation.',
+      config: [
+        ['Parkside Plot', '1,400 – 1,800 sq.ft.'],
+        ['Signature Estate Plot', '2,200 – 2,800 sq.ft.']
+      ],
+      rera: RERA_PENDING,
+      towers: ['Green Valley Plots', 'Clubfront Enclave'],
+      images: [P + 'runwal-one.jpg']
+    },
+
+    /* ---------- COMMERCIAL SPACES MANDATES ---------- */
+    {
+      id: 'lodha-signet-thane',
+      category: 'Commercial Spaces',
+      dev: 'Lodha',
+      name: 'Lodha Signet & iThink',
+      area: 'Pokhran Rd 2 & Majiwada, Thane West',
+      region: 'Thane Luxury Corridor',
+      bhk: [],
+      typology: 'Grade-A Offices & Retail',
+      size: '450 – 3,200 sq.ft.',
+      price: '₹ 1.35 Cr*',
+      possession: 'Ready & Under construction',
+      about: 'Boutique Grade-A commercial offices and high-street retail spaces by Lodha in prime Thane West. Designed with grand air-conditioned arrival lobbies, high-speed elevators, and ample multi-level parking.',
+      config: [
+        ['Boutique Office Suite', '450 – 850 sq.ft.'],
+        ['Corporate Floor Plate', '1,500 – 3,200 sq.ft.']
+      ],
+      rera: RERA_PENDING,
+      towers: ['Lodha Signet', 'iThink Techno Campus'],
+      images: [P + 'lodha-flagship-banner.webp']
+    },
+    {
+      id: 'sheth-cnergy-thane',
+      category: 'Commercial Spaces',
+      dev: 'Ashwin Sheth',
+      name: 'Sheth Cnergy Business Park',
+      area: 'Wagle Estate / EEH, Thane West',
+      region: 'Thane Luxury Corridor',
+      bhk: [],
+      typology: 'Grade-A Office Suites & Retail',
+      size: '520 – 4,500 sq.ft.',
+      price: '₹ 1.48 Cr*',
+      possession: 'Ready & Phased',
+      about: 'Landmark commercial and IT business hub fronting the Eastern Express Highway & Wagle Estate business district. Offers flexible modular office spaces, executive lounges, and flagship ground-floor retail.',
+      config: [
+        ['Executive Office', '520 – 980 sq.ft.'],
+        ['Enterprise Suite', '1,800 – 4,500 sq.ft.']
+      ],
+      rera: RERA_PENDING,
+      towers: ['Cnergy Commercial Tower', 'High-Street Retail Plaza'],
+      images: [P + 'sheth-avalon.jpg']
+    },
+    {
+      id: 'kalpataru-prime-commercial',
+      category: 'Commercial Spaces',
+      dev: 'Kalpataru',
+      name: 'Kalpataru Prime & Business Park',
+      area: 'Wagle Estate & Kolshet, Thane West',
+      region: 'Thane Luxury Corridor',
+      bhk: [],
+      typology: 'Corporate Offices & Flagship Retail',
+      size: '600 – 5,000 sq.ft.',
+      price: '₹ 1.65 Cr*',
+      possession: 'Ready & Under construction',
+      about: 'LEED-certified commercial development engineered for modern enterprises, clinics, and retail brands. Features double-glazed glass facades, rooftop cafeteria decks, and seamless access to EEH and upcoming Metro.',
+      config: [
+        ['Smart Commercial Unit', '600 – 1,100 sq.ft.'],
+        ['Full Corporate Wing', '2,400 – 5,000 sq.ft.']
+      ],
+      rera: RERA_PENDING,
+      towers: ['Kalpataru Prime', 'Parkcity Retail Promenade'],
+      images: [P + 'dlf-westpark-elevation.jpg']
+    },
+    {
+      id: 'raymond-highstreet-commercial',
+      category: 'Commercial Spaces',
+      dev: 'Raymond',
+      name: 'Raymond High-Street & Studios',
+      area: 'Pokhran Road 1 & 2, Thane West',
+      region: 'Thane Luxury Corridor',
+      bhk: [],
+      typology: 'High-Street Retail & Boutique Offices',
+      size: '420 – 2,100 sq.ft.',
+      price: '₹ 1.90 Cr*',
+      possession: 'Under construction',
+      about: 'Signature European-styled high-street retail boulevard and boutique office spaces serving a captive affluent catchment of over 5,000+ luxury residences on Pokhran Road.',
+      config: [
+        ['High-Street Retail Shop', '420 – 900 sq.ft.'],
+        ['Corner Flagship Showroom', '1,200 – 2,100 sq.ft.']
+      ],
+      rera: RERA_PENDING,
+      towers: ['The Boulevard Retail', 'Signature Studio Offices'],
+      images: [P + 'raymond-invictus.jpg']
+    },
+    {
+      id: 'dosti-pinnacle-commercial',
+      category: 'Commercial Spaces',
+      dev: 'Dosti',
+      name: 'Dosti Pinnacle & Imperia',
+      area: 'Wagle Estate & Ghodbunder Rd, Thane',
+      region: 'Thane Luxury Corridor',
+      bhk: [],
+      typology: 'Corporate Suites & Showrooms',
+      size: '480 – 3,000 sq.ft.',
+      price: '₹ 1.10 Cr*',
+      possession: 'Ready to move',
+      about: 'Established commercial towers offering high rental yield corporate offices and main-road showrooms in Thane’s premier business zones with 24/7 power backup and concierge desk.',
+      config: [
+        ['Studio Office', '480 – 820 sq.ft.'],
+        ['Showroom / Floor Suite', '1,500 – 3,000 sq.ft.']
+      ],
+      rera: RERA_PENDING,
+      towers: ['Dosti Pinnacle', 'Dosti Imperia Commercial'],
+      images: [P + 'rustomjee-crown-tower.webp']
+    },
+    {
+      id: 'godrej-bkc-commercial',
+      category: 'Commercial Spaces',
+      dev: 'Godrej',
+      name: 'Godrej BKC Commercial',
+      area: 'Bandra Kurla Complex (BKC), Mumbai',
+      region: 'Western Suburbs',
+      bhk: [],
+      typology: 'Trophy Grade-A Office Floors',
+      size: '1,500 – 12,000 sq.ft.',
+      price: '₹ 9.50 Cr*',
+      possession: 'Ready to move',
+      about: 'LEED Platinum iconic commercial address in the heart of Bandra Kurla Complex, housing global financial institutions, private wealth offices, and multinational headquarters.',
+      config: [
+        ['Executive Floor Suite', '1,500 – 3,500 sq.ft.'],
+        ['Full Trophy Floor Plate', '6,000 – 12,000 sq.ft.']
+      ],
+      rera: RERA_PENDING,
+      towers: ['Godrej BKC Tower'],
+      images: [P + 'godrej-bkc-hero.webp']
     }
   ];
 
@@ -355,7 +612,7 @@
   const devShort = (k) => k;
   const esc = (s) => String(s || '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
-  const state = { dev: 'All', loc: 'All', bhk: '' };
+  const state = { cat: 'Residences', dev: 'All', loc: 'All', bhk: '' };
 
   /* ---------- Lenis Smooth Scroll ---------- */
   let lenis = null;
@@ -398,9 +655,10 @@
       </button>`;
   }
   function renderReel() {
-    const html = PROJECTS.map(reelCard).join('');
+    const resList = PROJECTS.filter((p) => (p.category || 'Residences') === 'Residences');
+    const html = resList.map(reelCard).join('');
     $('#reelTrack').innerHTML = html + html; // doubled for a seamless infinite loop
-    $$('#reelTrack .hero-card').forEach((c, i) => { if (i >= PROJECTS.length) c.setAttribute('aria-hidden', 'true'), c.tabIndex = -1; });
+    $$('#reelTrack .hero-card').forEach((c, i) => { if (i >= resList.length) c.setAttribute('aria-hidden', 'true'), c.tabIndex = -1; });
   }
 
   /* ---------- Hero background switcher ---------- */
@@ -454,16 +712,30 @@
       return `
         <button class="partner reveal ${state.dev === d.key ? 'active' : ''}" data-dev="${d.key}" style="--d:${(i % 5) * 60}ms" aria-pressed="${state.dev === d.key}">
           <img src="${d.logo}" alt="${esc(d.label)}" loading="lazy" />
-          <span class="count">${n} ${n === 1 ? 'mandate' : 'mandates'}</span>
+          <div class="flex flex-col gap-2">
+            <span class="partner-name">${esc(d.label)}</span>
+            <span class="count">${n} ${n === 1 ? 'mandate' : 'mandates'}</span>
+          </div>
         </button>`;
     }).join('');
     observeReveals($('#partnerStrip'));
+  }
+  function renderNavDevs() {
+    const grid = $('#navDevGrid');
+    if (!grid) return;
+    grid.innerHTML = DEVELOPERS.map((d) => {
+      const n = PROJECTS.filter((p) => p.dev === d.key).length;
+      return `<button type="button" class="nav-dev-item ${state.dev === d.key ? 'active' : ''}" data-nav-dev="${d.key}"><span>${esc(d.label)}</span><span class="dev-count">${n}</span></button>`;
+    }).join('');
   }
   function syncPartners() {
     $$('#partnerStrip .partner').forEach((b) => {
       const on = b.dataset.dev === state.dev;
       b.classList.toggle('active', on);
       b.setAttribute('aria-pressed', on);
+    });
+    $$('#navDevGrid .nav-dev-item').forEach((b) => {
+      b.classList.toggle('active', b.dataset.navDev === state.dev);
     });
   }
 
@@ -480,6 +752,8 @@
   function syncChips() {
     $$('#heroChips .chip, #gridChips .chip').forEach((c) => c.classList.toggle('active', c.dataset.dev === state.dev));
     $$('.region-tab').forEach((b) => b.classList.toggle('active', b.dataset.loc === state.loc));
+    $$('.cat-tab').forEach((b) => b.classList.toggle('active', b.dataset.cat === state.cat));
+    $$('header [data-nav-cat]').forEach((a) => a.classList.toggle('active', a.dataset.navCat === state.cat));
   }
 
   /* ---------- Selects ---------- */
@@ -500,6 +774,8 @@
 
   /* ---------- Grid Matching ---------- */
   function matches(p) {
+    const pCat = p.category || 'Residences';
+    if (state.cat !== 'All' && pCat !== state.cat) return false;
     if (state.dev !== 'All' && p.dev !== state.dev) return false;
     if (state.loc !== 'All') {
       if (state.loc === 'Thane Luxury Corridor') {
@@ -541,6 +817,12 @@
 
   function renderGrid() {
     const list = PROJECTS.filter(matches);
+    const titleEl = $('#portfolioTitle');
+    if (titleEl) {
+      titleEl.textContent = state.cat === 'All'
+        ? (state.dev !== 'All' ? devLabel(state.dev) : 'All Mandates')
+        : state.cat;
+    }
     $('#grid').innerHTML = list.map(cardHTML).join('');
     $('#emptyState').classList.toggle('hidden', list.length > 0);
     const countText = `${list.length} ${list.length === 1 ? 'mandate' : 'mandates'}` +
@@ -551,8 +833,23 @@
     if (lenis) lenis.resize();
   }
 
-  function setDev(key, { scroll = false } = {}) {
-    state.dev = state.dev === key && key !== 'All' ? 'All' : key;
+  function setCategory(cat, { scroll = false } = {}) {
+    state.cat = cat;
+    state.dev = 'All';
+    state.loc = 'All';
+    state.bhk = '';
+    syncChips(); syncPartners(); renderGrid();
+    if (scroll) scrollToEl('#residences');
+  }
+
+  function setDev(key, { scroll = false, allCats = false } = {}) {
+    if (allCats) {
+      state.cat = 'All';
+      state.loc = 'All';
+      state.dev = key;
+    } else {
+      state.dev = state.dev === key && key !== 'All' ? 'All' : key;
+    }
     syncChips(); syncPartners(); renderGrid();
     if (scroll) scrollToEl('#residences');
   }
@@ -696,6 +993,28 @@
   document.addEventListener('click', (e) => {
     if (e.target.closest('[data-stop]')) { e.stopPropagation(); return; }
 
+    const navCat = e.target.closest('[data-nav-cat]');
+    if (navCat) {
+      e.preventDefault();
+      setCategory(navCat.dataset.navCat, { scroll: true });
+      return;
+    }
+
+    const navDev = e.target.closest('[data-nav-dev]');
+    if (navDev) {
+      e.preventDefault();
+      const wrap = $('#navDevWrap');
+      if (wrap) wrap.classList.remove('open');
+      setDev(navDev.dataset.navDev, { scroll: true, allCats: true });
+      return;
+    }
+
+    const catTab = e.target.closest('.cat-tab');
+    if (catTab) {
+      setCategory(catTab.dataset.cat);
+      return;
+    }
+
     const regTab = e.target.closest('.region-tab');
     if (regTab) {
       state.loc = regTab.dataset.loc;
@@ -707,10 +1026,10 @@
     }
 
     const chip = e.target.closest('.chip');
-    if (chip) { setDev(chip.dataset.dev === state.dev ? 'All' : chip.dataset.dev); return; }
+    if (chip && chip.dataset.dev !== undefined) { setDev(chip.dataset.dev === state.dev ? 'All' : chip.dataset.dev); return; }
 
     const partner = e.target.closest('.partner');
-    if (partner) { setDev(partner.dataset.dev, { scroll: state.dev !== partner.dataset.dev }); return; }
+    if (partner) { setDev(partner.dataset.dev, { scroll: true, allCats: true }); return; }
 
     const thumb = e.target.closest('.thumb');
     if (thumb) { setMain(thumb.dataset.src); return; }
@@ -731,7 +1050,7 @@
   $('#heroBhk')?.addEventListener('change', (e) => { state.bhk = e.target.value; renderGrid(); });
   $('#heroSearch')?.addEventListener('submit', (e) => { e.preventDefault(); scrollToEl('#residences'); });
   $('#resetFilters').addEventListener('click', () => {
-    state.dev = 'All'; state.loc = 'All'; state.bhk = '';
+    state.cat = 'Residences'; state.dev = 'All'; state.loc = 'All'; state.bhk = '';
     const _l = $('#heroLocation'), _b = $('#heroBhk'); if (_l) _l.value = 'All'; if (_b) _b.value = '';
     syncChips(); syncPartners(); renderGrid();
   });
@@ -809,6 +1128,23 @@
   renderChips();
   renderSelects();
   renderPartners();
-  renderGrid();
+  renderNavDevs();
+
+  // Support cross-page hash navigation (#land-plots, #commercial-spaces, #dev-<key>)
+  const initHash = decodeURIComponent(location.hash || '');
+  if (initHash === '#land-plots') {
+    setCategory('Land Plots', { scroll: true });
+  } else if (initHash === '#commercial-spaces') {
+    setCategory('Commercial Spaces', { scroll: true });
+  } else if (initHash.startsWith('#dev-')) {
+    const devKey = initHash.slice(5);
+    if (DEVELOPERS.some((d) => d.key === devKey)) {
+      setDev(devKey, { scroll: true, allCats: true });
+    } else {
+      renderGrid();
+    }
+  } else {
+    renderGrid();
+  }
   observeReveals();
 })();

@@ -142,15 +142,50 @@ section[id] { scroll-margin-top: 68px; }
 /* Partner strip */
 .partner {
   background: var(--stone); border-radius: 16px; padding: 22px; text-align: left; border: 0; cursor: pointer;
-  display: flex; flex-direction: column; justify-content: space-between; min-height: 160px;
+  display: flex; flex-direction: column; justify-content: space-between; gap: 12px; min-height: 168px;
   transition: background .4s var(--ease), transform .5s var(--ease);
 }
 .partner:hover { transform: translate3d(0, -4px, 0); background: #e4e1d9; }
 .partner.active { background: var(--ink); }
 .partner.active .count { background: #fff; color: var(--ink); }
+.partner.active .partner-name { color: #fff; }
 .partner img { height: 34px; max-width: 130px; object-fit: contain; object-position: left center; mix-blend-mode: multiply; }
 .partner.active img { filter: brightness(0) invert(1); mix-blend-mode: normal; }
+.partner-name { font-size: 13px; font-weight: 600; color: var(--ink); letter-spacing: -0.01em; line-height: 1.25; }
 .count { align-self: flex-start; background: #fff; border-radius: 999px; font-size: 12px; font-weight: 500; padding: 5px 12px; }
+
+/* Navbar Developers Dropdown */
+.nav-link.active { color: var(--ink); font-weight: 600; }
+.nav-dev-wrap { position: relative; display: inline-flex; align-items: center; }
+.nav-dev-menu {
+  position: absolute; top: calc(100% + 14px); left: 50%; transform: translateX(-50%) translateY(6px);
+  width: 420px; background: rgba(255,255,255,0.98); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(17,17,17,0.08); border-radius: 20px; padding: 14px;
+  box-shadow: 0 24px 60px rgba(17,17,17,0.12);
+  opacity: 0; visibility: hidden; pointer-events: none;
+  transition: opacity .22s var(--ease), transform .22s var(--ease), visibility 0s linear .22s;
+  z-index: 60;
+}
+.nav-dev-wrap::after {
+  content: ""; position: absolute; left: 0; right: 0; top: 100%; height: 18px;
+}
+.nav-dev-wrap:hover .nav-dev-menu,
+.nav-dev-wrap:focus-within .nav-dev-menu,
+.nav-dev-wrap.open .nav-dev-menu {
+  opacity: 1; visibility: visible; pointer-events: auto;
+  transform: translateX(-50%) translateY(0);
+  transition: opacity .22s var(--ease), transform .22s var(--ease), visibility 0s;
+}
+.nav-dev-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px; }
+.nav-dev-item {
+  display: flex; align-items: center; justify-content: space-between; gap: 8px;
+  width: 100%; text-align: left; padding: 9px 12px; border-radius: 11px;
+  font-size: 13px; font-weight: 500; color: var(--ink); background: transparent; border: 0;
+  cursor: pointer; text-decoration: none; transition: background .2s var(--ease), color .2s var(--ease);
+}
+.nav-dev-item:hover { background: var(--stone); }
+.nav-dev-item.active { background: var(--ink); color: #fff; }
+.nav-dev-item span.dev-count { font-size: 11px; opacity: 0.6; }
 
 /* Residence card */
 .res-card { cursor: pointer; }

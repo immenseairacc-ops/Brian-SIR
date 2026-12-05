@@ -37,9 +37,23 @@
           <span class="text-[10px] sm:text-[11px] font-medium tracking-wider text-muted uppercase">Realtors</span>
         </div>
       </a>
-      <nav class="hidden md:flex items-center gap-8 lg:gap-10 text-sm font-medium">
-        <a class="nav-link" href="#residences">Residences</a>
-        <a class="nav-link" href="#developers">Developers</a>
+      <nav class="hidden md:flex items-center gap-6 lg:gap-8 text-sm font-medium">
+        <a class="nav-link active" href="#residences" data-nav-cat="Residences">Residences</a>
+        <a class="nav-link" href="#land-plots" data-nav-cat="Land Plots">Land Plots</a>
+        <a class="nav-link" href="#commercial-spaces" data-nav-cat="Commercial Spaces">Commercial Spaces</a>
+        <div class="nav-dev-wrap" id="navDevWrap">
+          <a class="nav-link inline-flex items-center gap-1" href="#developers" id="navDevTrigger">
+            <span>Developers</span>
+            <svg class="w-3.5 h-3.5 opacity-60" viewBox="0 0 12 8" fill="none" stroke="currentColor" stroke-width="1.6"><path d="m1 1.5 5 5 5-5"/></svg>
+          </a>
+          <div class="nav-dev-menu" role="menu" aria-label="Developer Partners">
+            <div class="flex items-center justify-between px-3 pb-2 mb-1.5 border-b border-black/[0.06]">
+              <span class="text-[11px] font-semibold uppercase tracking-wider text-muted">All Developers</span>
+              <a href="#developers" class="text-[11px] font-medium text-ink hover:underline">View All ↗</a>
+            </div>
+            <div id="navDevGrid" class="nav-dev-grid"></div>
+          </div>
+        </div>
         <a class="nav-link" href="contact.html">Contact</a>
       </nav>
       <a href="#contact" class="bg-[#111111] text-white rounded-full px-4 sm:px-6 py-2 sm:py-2.5 text-xs sm:text-sm font-medium hover:bg-black/80 transition whitespace-nowrap shrink-0">Schedule a Visit ↗</a>
@@ -95,15 +109,22 @@
       <div id="partnerStrip" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-7 gap-3.5 sm:gap-4"></div>
     </section>
 
-    <!-- Residences -->
+    <!-- Residences / Portfolio Mandates -->
     <section id="residences" class="max-w-[1440px] mx-auto px-5 md:px-10 py-20">
       <div class="reveal flex flex-col gap-6 mb-10">
         <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-4">
           <div>
             <span class="text-xs font-semibold uppercase tracking-wider text-muted">Portfolio Mandates</span>
-            <h2 class="display text-4xl md:text-6xl font-medium mt-1">Residences</h2>
+            <h2 id="portfolioTitle" class="display text-4xl md:text-6xl font-medium mt-1">Residences</h2>
           </div>
           <p id="resultCount" class="text-sm text-muted"></p>
+        </div>
+
+        <!-- Category Tabs: Residences · Land Plots · Commercial Spaces -->
+        <div class="flex flex-wrap items-center gap-2 pt-1">
+          <button type="button" class="cat-tab chip active" data-cat="Residences">Residences</button>
+          <button type="button" class="cat-tab chip" data-cat="Land Plots">Land Plots</button>
+          <button type="button" class="cat-tab chip" data-cat="Commercial Spaces">Commercial Spaces</button>
         </div>
 
         <!-- Region & Corridor Quick Filter Tabs -->
@@ -194,7 +215,9 @@
           <p class="text-sm text-muted mt-2">Authorised Channel Partner for Lodha, Godrej Properties, Rustomjee, DLF, and Puraniks.</p>
         </div>
         <div class="flex flex-wrap gap-6 text-sm font-medium">
-          <a href="#residences" class="nav-link">Residences</a>
+          <a href="#residences" data-nav-cat="Residences" class="nav-link">Residences</a>
+          <a href="#land-plots" data-nav-cat="Land Plots" class="nav-link">Land Plots</a>
+          <a href="#commercial-spaces" data-nav-cat="Commercial Spaces" class="nav-link">Commercial Spaces</a>
           <a href="#developers" class="nav-link">Developers</a>
           <a href="contact.html" class="nav-link">Contact Us</a>
           <a href="terms.html" class="nav-link">Terms &amp; Conditions</a>

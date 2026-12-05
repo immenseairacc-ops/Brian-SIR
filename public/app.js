@@ -747,7 +747,7 @@
     const items = [['All', 'All Developers'], ...DEVELOPERS.map((d) => [d.key, d.label])];
     const html = items.map(([k, l]) => chipHTML(k, l)).join('');
     const hc = $('#heroChips'); if (hc) hc.innerHTML = html;
-    $('#gridChips').innerHTML = html;
+    const gc = $('#gridChips'); if (gc) gc.innerHTML = html;
   }
   function syncChips() {
     $$('#heroChips .chip, #gridChips .chip').forEach((c) => c.classList.toggle('active', c.dataset.dev === state.dev));

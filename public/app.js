@@ -683,15 +683,15 @@
       </button>`;
   }
   function renderReel() {
-    // Mix Residences, Land Plots, and Commercial Spaces in the Hero auto-gliding marquee
-    const res = PROJECTS.filter((p) => (p.category || 'Residences') === 'Residences');
+    // Mix Land Plots, Residences, and Commercial Spaces right from the first cards in the Hero marquee
     const plots = PROJECTS.filter((p) => p.category === 'Land Plots');
+    const res = PROJECTS.filter((p) => (p.category || 'Residences') === 'Residences');
     const comm = PROJECTS.filter((p) => p.category === 'Commercial Spaces');
     const mixed = [];
-    const maxLen = Math.max(res.length, plots.length, comm.length);
+    const maxLen = Math.max(plots.length, res.length, comm.length);
     for (let i = 0; i < maxLen; i++) {
-      if (res[i]) mixed.push(res[i]);
       if (plots[i]) mixed.push(plots[i]);
+      if (res[i]) mixed.push(res[i]);
       if (comm[i]) mixed.push(comm[i]);
     }
     const html = mixed.map(reelCard).join('');
@@ -701,15 +701,15 @@
 
   /* ---------- Hero background switcher ---------- */
   const HERO_IDS = [
-    'raymond-invictus',
     'kalpataru-aria-plots',
-    'godrej-bkc-commercial',
+    'raymond-invictus',
     'neoliv-khopoli-plots',
-    'dlf-westpark',
+    'godrej-bkc-commercial',
     'hoabl-khopoli-plots',
-    'lodha-bellevue',
+    'dlf-westpark',
     'shapoorji-india-wellness',
-    'rustomjee-urbania-thane'
+    'lodha-bellevue',
+    'rudram-karjat-blooms'
   ];
 
   function initHero() {

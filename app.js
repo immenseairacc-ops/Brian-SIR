@@ -25,7 +25,8 @@
     { key: 'Rudram',       label: 'Rudram Realty',       logo: L + 'rudram-realty-logo.png' },
     { key: 'Sugee',        label: 'Sugee Group',         logo: L + 'sugee-group-logo.png' },
     { key: 'NeoLiv',       label: 'NeoLiv',              logo: L + 'neoliv-logo.png' },
-    { key: 'HoABL',        label: 'The House of Abhinandan Lodha', logo: L + 'hoabl-logo.png' }
+    { key: 'HoABL',        label: 'The House of Abhinandan Lodha', logo: L + 'hoabl-logo.png' },
+    { key: 'Shapoorji',    label: 'Shapoorji Pallonji',  logo: L + 'shapoorji-pallonji-logo.png' }
   ];
 
   const PROJECTS = [
@@ -458,6 +459,27 @@
       rera: 'P52000078507',
       towers: ['50-Acre Hilltop Estate', '40,000 sq.ft. Clubhouse', '50+ Resort Amenities', '40 mins to NMIA Airport'],
       images: [P + 'hoabl-khopoli.jpg']
+    },
+    {
+      id: 'shapoorji-india-wellness',
+      category: 'Land Plots',
+      dev: 'Shapoorji',
+      name: 'India Wellness — Shapoorji',
+      area: 'Khopoli, Mumbai–Pune Expressway',
+      region: 'Thane Luxury Corridor',
+      bhk: [],
+      typology: 'Wellness NA Villa Plots',
+      size: '1,750 – 4,000 sq.ft.',
+      price: '₹ 90 Lakhs*',
+      possession: 'Phased Handover',
+      about: 'India’s Wellness Capital by Shapoorji Pallonji Real Estate—a landmark 900+ acre master-planned wellness plotted township nestled in the Sahyadri foothills near Khopoli and the Mumbai–Pune Expressway. Features lakefront vistas, wellness gardens, wide paved avenues, and clear-title NA villa plots.',
+      config: [
+        ['Standard Wellness Plot', '1,750 – 2,000 sq.ft.'],
+        ['Lakeview & Signature Plot', '2,500 – 4,000 sq.ft.']
+      ],
+      rera: 'PP1270002602610',
+      towers: ['900+ Acre Master Plan', 'Phase 1 (200+ Acres)', 'Lakefront & Hill Views', 'Clear-Title NA Villa Plots'],
+      images: [P + 'shapoorji-india-wellness.jpg']
     },
     {
       id: 'godrej-hillview-plots',

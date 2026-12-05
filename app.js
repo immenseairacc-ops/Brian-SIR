@@ -26,7 +26,8 @@
     { key: 'Sugee',        label: 'Sugee Group',         logo: L + 'sugee-group-logo.png' },
     { key: 'NeoLiv',       label: 'NeoLiv',              logo: L + 'neoliv-logo.png' },
     { key: 'HoABL',        label: 'The House of Abhinandan Lodha', logo: L + 'hoabl-logo.png' },
-    { key: 'Shapoorji',    label: 'Shapoorji Pallonji',  logo: L + 'shapoorji-pallonji-logo.png' }
+    { key: 'Shapoorji',    label: 'Shapoorji Pallonji',  logo: L + 'shapoorji-pallonji-logo.png' },
+    { key: 'Tantra',       label: 'Tantra Realty',       logo: L + 'tantra-realty-logo.png' }
   ];
 
   const PROJECTS = [
@@ -480,6 +481,27 @@
       rera: 'PP1270002602610',
       towers: ['900+ Acre Master Plan', 'Phase 1 (200+ Acres)', 'Lakefront & Hill Views', 'Clear-Title NA Villa Plots'],
       images: [P + 'shapoorji-india-wellness.jpg']
+    },
+    {
+      id: 'tantra-vale-of-dapoli',
+      category: 'Land Plots',
+      dev: 'Tantra',
+      name: 'The Vale of Dapoli',
+      area: 'Kumbhave, Dapoli (Konkan)',
+      region: 'Thane Luxury Corridor',
+      bhk: [],
+      typology: 'Eco-Luxury Estate Plots',
+      size: '5.5+ Acre Sanctioned Layout',
+      price: 'Price on Request*',
+      possession: 'Phased Handover',
+      about: 'Bespoke residential nature and estate plots by Tantra Realty nestled in the verdant hills of Kumbhave, Dapoli along the Konkan belt. Planned across a sanctioned 22,342 sq.mt. layout with eco-luxury villa options, lush valley views, and serene coastal-hill connectivity.',
+      config: [
+        ['Estate Villa Plots', 'Custom Sizes Available'],
+        ['Eco-Luxury Resort Villas', '2 & 3 BHK Options']
+      ],
+      rera: 'PP1280002601961',
+      towers: ['Sanctioned Plotted Layout', 'Konkan Hilltop Views', 'Eco-Luxury Villa Options', 'MahaRERA Registered'],
+      images: [P + 'tantra-vale-of-dapoli.jpg']
     },
     {
       id: 'godrej-hillview-plots',

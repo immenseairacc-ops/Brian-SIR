@@ -23,7 +23,8 @@
     { key: 'DLF',          label: 'DLF',                 logo: L + 'dlf-logo-dark.webp' },
     { key: 'Puraniks',     label: 'Puraniks',            logo: L + 'puraniks-logo.svg' },
     { key: 'Rudram',       label: 'Rudram Realty',       logo: L + 'rudram-realty-logo.png' },
-    { key: 'Sugee',        label: 'Sugee Group',         logo: L + 'sugee-group-logo.png' }
+    { key: 'Sugee',        label: 'Sugee Group',         logo: L + 'sugee-group-logo.png' },
+    { key: 'NeoLiv',       label: 'NeoLiv',              logo: L + 'neoliv-logo.png' }
   ];
 
   const PROJECTS = [
@@ -413,6 +414,27 @@
       rera: 'PP1270002600654',
       towers: ['51 Exclusive NA Plots', 'Individual 7/12 Extract', 'Zen & Butterfly Gardens', '24/7 Gated Security'],
       images: [P + 'sugee-verandas-karjat.jpg']
+    },
+    {
+      id: 'neoliv-khopoli-plots',
+      category: 'Land Plots',
+      dev: 'NeoLiv',
+      name: 'NeoLiv Khopoli',
+      area: 'Khopoli – Khalapur, Mumbai 3.0',
+      region: 'Thane Luxury Corridor',
+      bhk: [],
+      typology: 'NA Villa Plots',
+      size: '1,200 – 2,500+ sq.ft.',
+      price: '₹ 65 Lakhs*',
+      possession: 'Phased Handover',
+      about: 'A 43-acre forest-themed plotted residential estate by NeoLiv in the Khopoli–Khalapur Mumbai 3.0 growth corridor. Offers clear-title NA villa plots with resort clubhouse, infinity pool overlooking Sahyadri hills, underground utilities, and rapid access to the Mumbai–Pune Expressway & Navi Mumbai Airport.',
+      config: [
+        ['Standard Villa Plot', '1,200 – 1,500 sq.ft.'],
+        ['Grand Corner Plot', '1,800 – 2,500+ sq.ft.']
+      ],
+      rera: 'PP1270002602326 · PP1270002502087',
+      towers: ['Grand Forest Estate', '43-Acre Master Plan', 'Resort Clubhouse & Pool', 'Clear-Title NA Plots'],
+      images: [P + 'neoliv-khopoli.jpg']
     },
     {
       id: 'godrej-hillview-plots',

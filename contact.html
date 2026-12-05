@@ -95,7 +95,21 @@
         <a class="nav-link" href="developers.html">Developers</a>
         <a class="nav-link text-ink active" href="contact.html">Contact</a>
       </nav>
-      <a href="#contact-form-section" class="bg-[#111111] text-white rounded-full px-4 sm:px-6 py-2 sm:py-2.5 text-xs sm:text-sm font-medium hover:bg-black/80 transition whitespace-nowrap shrink-0">Schedule a Visit ↗</a>
+      <a href="#contact-form-section" class="hidden md:inline-flex bg-[#111111] text-white rounded-full px-6 py-2.5 text-sm font-medium hover:bg-black/80 transition whitespace-nowrap shrink-0">Schedule a Visit ↗</a>
+      <button id="mobileMenuBtn" type="button" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-full bg-black/[0.05] hover:bg-black/[0.1] text-[#111111] transition shrink-0" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+        <svg id="mobileMenuIconOpen" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <svg id="mobileMenuIconClose" class="w-5 h-5 hidden" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6l-12 12"/></svg>
+      </button>
+    </div>
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobileMenu" class="md:hidden hidden border-t border-black/[0.06] bg-[#F6F5F2]/98 backdrop-blur-xl px-5 py-4 shadow-lg">
+      <nav class="flex flex-col gap-1 text-[15px] font-medium">
+        <a class="mobile-nav-link px-3 py-2.5 rounded-xl hover:bg-black/[0.05] text-ink transition" href="index.html#residences">Residences</a>
+        <a class="mobile-nav-link px-3 py-2.5 rounded-xl hover:bg-black/[0.05] text-ink transition" href="index.html#land-plots">Land Plots</a>
+        <a class="mobile-nav-link px-3 py-2.5 rounded-xl hover:bg-black/[0.05] text-ink transition" href="index.html#commercial-spaces">Commercial Spaces</a>
+        <a class="mobile-nav-link px-3 py-2.5 rounded-xl hover:bg-black/[0.05] text-ink transition" href="developers.html">Developers</a>
+        <a class="mobile-nav-link px-3 py-2.5 rounded-xl bg-black/[0.05] text-ink font-semibold transition" href="contact.html">Contact</a>
+      </nav>
     </div>
   </header>
 
@@ -512,6 +526,30 @@
     document.addEventListener('keydown', (e) => {
       if (e.key === 'Escape' && tyModal && tyModal.classList.contains('active')) hideThankYouModal();
     });
+
+    // Mobile Menu Toggle
+    const mBtn = document.getElementById('mobileMenuBtn');
+    const mMenu = document.getElementById('mobileMenu');
+    const mOpen = document.getElementById('mobileMenuIconOpen');
+    const mClose = document.getElementById('mobileMenuIconClose');
+    if (mBtn && mMenu) {
+      mBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const open = mMenu.classList.contains('hidden');
+        mMenu.classList.toggle('hidden', !open);
+        mBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        if (mOpen) mOpen.classList.toggle('hidden', open);
+        if (mClose) mClose.classList.toggle('hidden', !open);
+      });
+      document.addEventListener('click', (e) => {
+        if (!mMenu.classList.contains('hidden') && !e.target.closest('#mobileMenu') && !e.target.closest('#mobileMenuBtn')) {
+          mMenu.classList.add('hidden');
+          mBtn.setAttribute('aria-expanded', 'false');
+          if (mOpen) mOpen.classList.remove('hidden');
+          if (mClose) mClose.classList.add('hidden');
+        }
+      });
+    }
   </script>
 
   

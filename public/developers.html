@@ -44,7 +44,21 @@
         <a class="nav-link text-ink active" href="developers.html">Developers</a>
         <a class="nav-link" href="contact.html">Contact</a>
       </nav>
-      <a href="contact.html" class="bg-[#111111] text-white rounded-full px-4 sm:px-6 py-2 sm:py-2.5 text-xs sm:text-sm font-medium hover:bg-black/80 transition whitespace-nowrap shrink-0">Schedule a Visit ↗</a>
+      <a href="contact.html" class="hidden md:inline-flex bg-[#111111] text-white rounded-full px-6 py-2.5 text-sm font-medium hover:bg-black/80 transition whitespace-nowrap shrink-0">Schedule a Visit ↗</a>
+      <button id="mobileMenuBtn" type="button" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-full bg-black/[0.05] hover:bg-black/[0.1] text-[#111111] transition shrink-0" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+        <svg id="mobileMenuIconOpen" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <svg id="mobileMenuIconClose" class="w-5 h-5 hidden" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6l-12 12"/></svg>
+      </button>
+    </div>
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobileMenu" class="md:hidden hidden border-t border-black/[0.06] bg-[#F6F5F2]/98 backdrop-blur-xl px-5 py-4 shadow-lg">
+      <nav class="flex flex-col gap-1 text-[15px] font-medium">
+        <a class="mobile-nav-link px-3 py-2.5 rounded-xl hover:bg-black/[0.05] text-ink transition" href="index.html#residences">Residences</a>
+        <a class="mobile-nav-link px-3 py-2.5 rounded-xl hover:bg-black/[0.05] text-ink transition" href="index.html#land-plots">Land Plots</a>
+        <a class="mobile-nav-link px-3 py-2.5 rounded-xl hover:bg-black/[0.05] text-ink transition" href="index.html#commercial-spaces">Commercial Spaces</a>
+        <a class="mobile-nav-link px-3 py-2.5 rounded-xl bg-black/[0.05] text-ink font-semibold transition" href="developers.html">Developers</a>
+        <a class="mobile-nav-link px-3 py-2.5 rounded-xl hover:bg-black/[0.05] text-ink transition" href="contact.html">Contact</a>
+      </nav>
     </div>
   </header>
 
@@ -241,6 +255,6 @@
   </div>
 
   <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
-  <script src="app.js?v=20261205"></script>
+  <script src="app.js?v=20261205c"></script>
 </body>
 </html>

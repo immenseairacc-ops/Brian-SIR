@@ -683,21 +683,33 @@
       </button>`;
   }
   function renderReel() {
-    const resList = PROJECTS.filter((p) => (p.category || 'Residences') === 'Residences');
-    const html = resList.map(reelCard).join('');
+    // Mix Residences, Land Plots, and Commercial Spaces in the Hero auto-gliding marquee
+    const res = PROJECTS.filter((p) => (p.category || 'Residences') === 'Residences');
+    const plots = PROJECTS.filter((p) => p.category === 'Land Plots');
+    const comm = PROJECTS.filter((p) => p.category === 'Commercial Spaces');
+    const mixed = [];
+    const maxLen = Math.max(res.length, plots.length, comm.length);
+    for (let i = 0; i < maxLen; i++) {
+      if (res[i]) mixed.push(res[i]);
+      if (plots[i]) mixed.push(plots[i]);
+      if (comm[i]) mixed.push(comm[i]);
+    }
+    const html = mixed.map(reelCard).join('');
     $('#reelTrack').innerHTML = html + html; // doubled for a seamless infinite loop
-    $$('#reelTrack .hero-card').forEach((c, i) => { if (i >= resList.length) c.setAttribute('aria-hidden', 'true'), c.tabIndex = -1; });
+    $$('#reelTrack .hero-card').forEach((c, i) => { if (i >= mixed.length) c.setAttribute('aria-hidden', 'true'), c.tabIndex = -1; });
   }
 
   /* ---------- Hero background switcher ---------- */
   const HERO_IDS = [
     'raymond-invictus',
-    'kalpataru-parkcity',
+    'kalpataru-aria-plots',
+    'godrej-bkc-commercial',
+    'neoliv-khopoli-plots',
     'dlf-westpark',
-    'sheth-avalon',
+    'hoabl-khopoli-plots',
     'lodha-bellevue',
-    'rustomjee-urbania-thane',
-    'piramal-vaikunth'
+    'shapoorji-india-wellness',
+    'rustomjee-urbania-thane'
   ];
 
   function initHero() {

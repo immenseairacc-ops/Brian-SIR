@@ -349,6 +349,28 @@
 
     /* ---------- LAND PLOTS MANDATES ---------- */
     {
+      id: 'kalpataru-aria-plots',
+      category: 'Land Plots',
+      dev: 'Kalpataru',
+      name: 'Kalpataru Aria',
+      area: 'Karjat (Karjat–Khopoli Road)',
+      region: 'Thane Luxury Corridor',
+      bhk: [],
+      typology: 'NA Villa Plots',
+      size: '1,700 – 3,500 sq.ft.',
+      price: '₹ 85 Lakhs*',
+      possession: 'Phased Handover',
+      about: 'An 80+ acre wellness-focused branded plotted development by Kalpataru in Karjat, nestled amidst Sahyadri hills with ready internal roads, landscaped botanical gardens, clubhouse, and clear-title NA villa plots.',
+      config: [
+        ['Standard Villa Plot', '1,700 – 2,056 sq.ft.'],
+        ['Grand Estate Plot', '2,300 – 2,500 sq.ft.'],
+        ['Signature Manor Plot', '3,000 – 3,500 sq.ft.']
+      ],
+      rera: 'P52000047146 · P52000050704 · P52000051573',
+      towers: ['Phase A', 'Phase B', 'Phase C', 'Phase D', 'Phase E'],
+      images: [P + 'kalpataru-aria-karjat.jpg']
+    },
+    {
       id: 'godrej-hillview-plots',
       category: 'Land Plots',
       dev: 'Godrej',
@@ -390,27 +412,6 @@
       rera: RERA_PENDING,
       towers: ['Avenue Enclave', 'Lakefront Villa Zone'],
       images: [P + 'lodha-bellevue-landscape.jpg']
-    },
-    {
-      id: 'kalpataru-aria-plots',
-      category: 'Land Plots',
-      dev: 'Kalpataru',
-      name: 'Kalpataru Aria Plots',
-      area: 'Karjat – Khopoli Belt, MMR',
-      region: 'Thane Luxury Corridor',
-      bhk: [],
-      typology: 'Master-Planned NA Plots',
-      size: '1,600 – 3,500 sq.ft.',
-      price: '₹ 85 Lakhs*',
-      possession: 'Ready & Phased',
-      about: 'Low-density weekend and primary villa land plots curated by Kalpataru amidst serene riverfront greens. Complete with 24/7 security, paved boulevards, wellness pavilion, and ready infrastructure.',
-      config: [
-        ['Garden Plot', '1,600 – 2,000 sq.ft.'],
-        ['Estate Villa Plot', '2,500 – 3,500 sq.ft.']
-      ],
-      rera: RERA_PENDING,
-      towers: ['Riverside Precinct', 'Meadow Plots'],
-      images: [P + 'kalpataru-parkcity.jpg']
     },
     {
       id: 'rustomjee-belle-vie-plots',

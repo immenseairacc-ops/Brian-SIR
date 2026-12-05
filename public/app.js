@@ -24,7 +24,8 @@
     { key: 'Puraniks',     label: 'Puraniks',            logo: L + 'puraniks-logo.svg' },
     { key: 'Rudram',       label: 'Rudram Realty',       logo: L + 'rudram-realty-logo.png' },
     { key: 'Sugee',        label: 'Sugee Group',         logo: L + 'sugee-group-logo.png' },
-    { key: 'NeoLiv',       label: 'NeoLiv',              logo: L + 'neoliv-logo.png' }
+    { key: 'NeoLiv',       label: 'NeoLiv',              logo: L + 'neoliv-logo.png' },
+    { key: 'HoABL',        label: 'The House of Abhinandan Lodha', logo: L + 'hoabl-logo.png' }
   ];
 
   const PROJECTS = [
@@ -435,6 +436,28 @@
       rera: 'PP1270002602326 · PP1270002502087',
       towers: ['Grand Forest Estate', '43-Acre Master Plan', 'Resort Clubhouse & Pool', 'Clear-Title NA Plots'],
       images: [P + 'neoliv-khopoli.jpg']
+    },
+    {
+      id: 'hoabl-khopoli-plots',
+      category: 'Land Plots',
+      dev: 'HoABL',
+      name: 'Aero Estate Khopoli',
+      area: 'Khopoli, Mumbai 3.0',
+      region: 'Thane Luxury Corridor',
+      bhk: [],
+      typology: 'Branded NA Villa Plots',
+      size: '1,066 – 2,260+ sq.ft.',
+      price: '₹ 54.99 Lakhs*',
+      possession: 'Phased Handover',
+      about: 'A 50-acre branded hilltop plotted estate by The House of Abhinandan Lodha in Khopoli (Mumbai 3.0), roughly 40 minutes from Navi Mumbai International Airport. Features a 40,000 sq.ft. hilltop clubhouse, landscaped waterfalls, 50+ lifestyle amenities, and clear-title NA villa plots.',
+      config: [
+        ['Compact Villa Plot', '1,066 – 1,259 sq.ft.'],
+        ['Signature Villa Plot', '1,507 – 1,750 sq.ft.'],
+        ['Grand Estate Plot', '2,260+ sq.ft.']
+      ],
+      rera: 'P52000078507',
+      towers: ['50-Acre Hilltop Estate', '40,000 sq.ft. Clubhouse', '50+ Resort Amenities', '40 mins to NMIA Airport'],
+      images: [P + 'hoabl-khopoli.jpg']
     },
     {
       id: 'godrej-hillview-plots',

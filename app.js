@@ -640,7 +640,8 @@
   const devShort = (k) => k;
   const esc = (s) => String(s || '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
-  const state = { cat: 'Residences', dev: 'All', loc: 'All', bhk: '' };
+  const isDevPage = document.body && document.body.dataset.page === 'developers';
+  const state = { cat: isDevPage ? 'All' : 'Residences', dev: 'All', loc: 'All', bhk: '' };
 
   /* ---------- Lenis Smooth Scroll ---------- */
   let lenis = null;
@@ -683,6 +684,7 @@
       </button>`;
   }
   function renderReel() {
+    if (!$('#reelTrack')) return;
     // Mix Land Plots, Residences, and Commercial Spaces right from the first cards in the Hero marquee
     const plots = PROJECTS.filter((p) => p.category === 'Land Plots');
     const res = PROJECTS.filter((p) => (p.category || 'Residences') === 'Residences');
@@ -713,6 +715,7 @@
   ];
 
   function initHero() {
+    if (!$('#heroSlides') || !$('#heroBars')) return;
     const slides = HERO_IDS.map((id) => PROJECTS.find((p) => p.id === id)).filter(Boolean);
     if (slides.length === 0) return;
     $('#heroSlides').innerHTML = slides.map((p) =>
@@ -869,6 +872,8 @@
       (state.dev !== 'All' ? ` by ${devLabel(state.dev)}` : '') +
       (state.loc !== 'All' ? ` in ${state.loc}` : '');
     $('#resultCount').textContent = countText;
+    const clearBtn = $('#clearDevBtn');
+    if (clearBtn) clearBtn.classList.toggle('hidden', state.dev === 'All');
     observeReveals($('#grid'));
     if (lenis) lenis.resize();
   }
@@ -1089,13 +1094,18 @@
   });
   $('#heroBhk')?.addEventListener('change', (e) => { state.bhk = e.target.value; renderGrid(); });
   $('#heroSearch')?.addEventListener('submit', (e) => { e.preventDefault(); scrollToEl('#residences'); });
-  $('#resetFilters').addEventListener('click', () => {
-    state.cat = 'Residences'; state.dev = 'All'; state.loc = 'All'; state.bhk = '';
+  $('#clearDevBtn')?.addEventListener('click', () => {
+    state.cat = isDevPage ? 'All' : 'Residences'; state.dev = 'All'; state.loc = 'All'; state.bhk = '';
+    syncChips(); syncPartners(); renderGrid();
+  });
+
+  $('#resetFilters')?.addEventListener('click', () => {
+    state.cat = isDevPage ? 'All' : 'Residences'; state.dev = 'All'; state.loc = 'All'; state.bhk = '';
     const _l = $('#heroLocation'), _b = $('#heroBhk'); if (_l) _l.value = 'All'; if (_b) _b.value = '';
     syncChips(); syncPartners(); renderGrid();
   });
 
-  $('#leadForm').addEventListener('submit', async (e) => {
+  $('#leadForm')?.addEventListener('submit', async (e) => {
     e.preventDefault();
     const f = e.currentTarget;
     const fd = Object.fromEntries(new FormData(f));

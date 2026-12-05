@@ -750,10 +750,12 @@
 
   /* ---------- Partner strip ---------- */
   function renderPartners() {
-    $('#partnerStrip').innerHTML = DEVELOPERS.map((d, i) => {
+    const strip = $('#partnerStrip');
+    if (!strip) return;
+    const cardsHTML = DEVELOPERS.map((d, i) => {
       const n = PROJECTS.filter((p) => p.dev === d.key).length;
       return `
-        <button class="partner reveal ${state.dev === d.key ? 'active' : ''}" data-dev="${d.key}" style="--d:${(i % 5) * 60}ms" aria-pressed="${state.dev === d.key}">
+        <button class="partner ${isDevPage ? 'reveal ' : ''}${state.dev === d.key ? 'active' : ''}" data-dev="${d.key}" style="--d:${(i % 5) * 60}ms" aria-pressed="${state.dev === d.key}">
           <img src="${d.logo}" alt="${esc(d.label)}" loading="lazy" />
           <div class="flex flex-col gap-2">
             <span class="partner-name">${esc(d.label)}</span>
@@ -761,7 +763,16 @@
           </div>
         </button>`;
     }).join('');
-    observeReveals($('#partnerStrip'));
+
+    if (!isDevPage && strip.classList.contains('partner-track')) {
+      strip.innerHTML = cardsHTML + cardsHTML; // doubled for seamless infinite left-to-right marquee
+      $$('.partner', strip).forEach((c, i) => {
+        if (i >= DEVELOPERS.length) { c.setAttribute('aria-hidden', 'true'); c.tabIndex = -1; }
+      });
+    } else {
+      strip.innerHTML = cardsHTML;
+      observeReveals(strip);
+    }
   }
   function renderNavDevs() {
     const grid = $('#navDevGrid');

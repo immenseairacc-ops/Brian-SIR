@@ -23,7 +23,7 @@
       }
     };
   </script>
-  <link rel="stylesheet" href="styles.css?v=20261205" />
+  <link rel="stylesheet" href="styles.css?v=20261205b" />
 </head>
 <body class="bg-canvas text-ink font-sans antialiased">
 
@@ -85,16 +85,21 @@
       </div>
     </section>
 
-    <!-- Developers -->
-    <section id="developers" class="max-w-[1440px] mx-auto px-5 md:px-10 py-20">
-      <div class="reveal mb-10 flex flex-col md:flex-row md:items-end justify-between gap-4">
+    <!-- Developers (Compact Left-to-Right Marquee) -->
+    <section id="developers" class="max-w-[1440px] mx-auto px-5 md:px-10 py-14">
+      <div class="reveal mb-7 flex flex-col md:flex-row md:items-end justify-between gap-4">
         <div>
           <span class="text-xs font-semibold uppercase tracking-wider text-muted">Curated Representation</span>
-          <h2 class="display text-4xl md:text-5xl font-medium mt-1">Developer partners</h2>
+          <h2 class="display text-3xl md:text-5xl font-medium mt-1">Developer partners</h2>
         </div>
-        <p class="text-sm text-muted max-w-md">Authorized representation for premier developers shaping the Mumbai MMR skyline and Thane luxury belts.</p>
+        <div class="flex flex-col sm:flex-row sm:items-center gap-3 sm:gap-5">
+          <p class="text-sm text-muted max-w-sm">Authorized representation for premier developers across Mumbai &amp; MMR.</p>
+          <a href="developers.html" class="shrink-0 inline-flex items-center gap-1.5 rounded-full bg-[#ECEAE4] hover:bg-[#111111] hover:text-white text-[#111111] px-4 py-2 text-xs font-semibold transition w-fit">View All Developers ↗</a>
+        </div>
       </div>
-      <div id="partnerStrip" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-7 gap-3.5 sm:gap-4"></div>
+      <div class="partner-marquee">
+        <div id="partnerStrip" class="partner-track"></div>
+      </div>
     </section>
 
     <!-- Residences / Portfolio Mandates -->
@@ -324,7 +329,7 @@
     </div>
   </div>
 
-  <script src="app.js?v=20261205"></script>
+  <script src="app.js?v=20261205b"></script>
 
   
 

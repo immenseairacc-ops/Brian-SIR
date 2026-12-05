@@ -154,6 +154,28 @@ section[id] { scroll-margin-top: 68px; }
 .partner-name { font-size: 13px; font-weight: 600; color: var(--ink); letter-spacing: -0.01em; line-height: 1.25; }
 .count { align-self: flex-start; background: #fff; border-radius: 999px; font-size: 12px; font-weight: 500; padding: 5px 12px; }
 
+/* Homepage Left-to-Right Auto-Gliding Developer Marquee */
+.partner-marquee {
+  position: relative; overflow: hidden; width: 100%; padding: 6px 0;
+  -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 4%, #000 96%, transparent 100%);
+  mask-image: linear-gradient(90deg, transparent 0%, #000 4%, #000 96%, transparent 100%);
+}
+.partner-track {
+  display: flex; gap: 16px; width: max-content; will-change: transform;
+  animation: partnerSlideLTR 48s linear infinite;
+}
+.partner-marquee:hover .partner-track { animation-play-state: paused; }
+.partner-track .partner {
+  flex: 0 0 auto; width: 196px; min-height: 146px; padding: 18px 20px;
+}
+@keyframes partnerSlideLTR {
+  from { transform: translate3d(-50%, 0, 0); }
+  to   { transform: translate3d(0, 0, 0); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .partner-track { animation: none; }
+}
+
 /* Navbar Developers Dropdown */
 .nav-link.active { color: var(--ink); font-weight: 600; }
 .nav-dev-wrap { position: relative; display: inline-flex; align-items: center; }

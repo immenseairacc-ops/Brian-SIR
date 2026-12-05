@@ -678,7 +678,6 @@
           <span class="hero-card-pill">${devShort(p.dev)}</span>
           <h3>${esc(p.name)}</h3>
           <p>${esc(p.area)}</p>
-          <p class="hc-price">${p.price}</p>
         </div>
         <span class="hero-card-go">↗</span>
       </button>`;
@@ -736,7 +735,7 @@
         if (k === idx) { void b.offsetWidth; b.classList.add('active'); }
       });
       $('#heroNowName').textContent = `${p.name} · ${devShort(p.dev)}`;
-      $('#heroNowLoc').textContent = `${p.area} · from ${p.price}`;
+      $('#heroNowLoc').textContent = p.area;
       $('#heroNowBtn').setAttribute('data-open', p.id);
       clearTimeout(timer);
       timer = setTimeout(() => show(idx + 1), 4500);
@@ -858,7 +857,6 @@
         <div class="mt-5">
           <div class="flex items-baseline justify-between gap-4">
             <h3 class="text-2xl font-medium tracking-tight text-[#111111]">${esc(p.name)}</h3>
-            <p class="text-lg font-medium text-[#111111] whitespace-nowrap">${p.price}</p>
           </div>
           <p class="mt-1.5 text-sm text-[#6E6D68]">${esc(p.area)} &nbsp;•&nbsp; ${p.typology} &nbsp;•&nbsp; ${p.size}</p>
           <div class="mt-4 flex flex-wrap gap-2">
@@ -946,7 +944,8 @@
       }
     }
 
-    $('#dPrice').textContent = p.price;
+    const dPriceEl = $('#dPrice');
+    if (dPriceEl) dPriceEl.textContent = '';
     $('#dPossession').textContent = p.possession;
     $('#dRera').textContent = p.rera;
     $('#dWhatsapp').href = waLink(`Hello, I'd like to enquire about ${p.name} (${devLabel(p.dev)}), ${p.area}. Please share availability and the cost sheet.`);

@@ -21,7 +21,8 @@
     { key: 'Lodha',        label: 'Lodha',               logo: L + 'lodha-logo.svg' },
     { key: 'Godrej',       label: 'Godrej Properties',   logo: L + 'godrej-logo.svg' },
     { key: 'DLF',          label: 'DLF',                 logo: L + 'dlf-logo-dark.webp' },
-    { key: 'Puraniks',     label: 'Puraniks',            logo: L + 'puraniks-logo.svg' }
+    { key: 'Puraniks',     label: 'Puraniks',            logo: L + 'puraniks-logo.svg' },
+    { key: 'Rudram',       label: 'Rudram Realty',       logo: L + 'rudram-realty-logo.png' }
   ];
 
   const PROJECTS = [
@@ -369,6 +370,27 @@
       rera: 'P52000047146 · P52000050704 · P52000051573',
       towers: ['Phase A', 'Phase B', 'Phase C', 'Phase D', 'Phase E'],
       images: [P + 'kalpataru-aria-karjat.jpg']
+    },
+    {
+      id: 'rudram-karjat-blooms',
+      category: 'Land Plots',
+      dev: 'Rudram',
+      name: 'Karjat Blooms',
+      area: 'Karjat (Karjat–Khopoli Road)',
+      region: 'Thane Luxury Corridor',
+      bhk: [],
+      typology: 'Farm & Estate Villa Plots',
+      size: '42-Acre Gated Estate',
+      price: 'Price on Request*',
+      possession: 'Ready & Phased',
+      about: 'Farm living and legacy estate plots by Rudram Realty nestled in the verdant Sahyadri foothills—just 68 km from Mumbai via the Expressway and 45 km from Navi Mumbai International Airport. Features a grand entrance gate, paved internal roads, underground utilities, landscaped gardens, and 24/7 manned security.',
+      config: [
+        ['Estate Villa Plots', 'Custom Sizes Available'],
+        ['Managed Farmland Plots', '42-Acre Master Plan']
+      ],
+      rera: RERA_PENDING,
+      towers: ['Grand Entrance Gate', 'Paved Internal Roads', '24/7 Manned Security', 'Landscaped Gardens'],
+      images: [P + 'rudram-karjat-blooms.jpg']
     },
     {
       id: 'godrej-hillview-plots',
